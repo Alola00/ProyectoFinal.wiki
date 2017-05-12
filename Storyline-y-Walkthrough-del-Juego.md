@@ -2,7 +2,7 @@
 
 Niveles:
 1 - Consta de las afueras de la mansión, donde Sienna y Lailah caminan y se cuenta la backstory del juego, mecánicas básicas y se muestra la ambientación del juego mediante el escenario mostrado.
-El puzzle consta de intentar abrirse paso hacia la mansión mediante forzar la cerradura de la puerta exterior con un hairpin de Lailah, o, si el jugador es super-duper listo, encontrar la llave oculta adelante de la puerta.
+El puzzle consta de intentar abrirse paso hacia la mansión mediante forzar la cerradura de la puerta exterior con un hairpin de Lailah.
 
 2 - Jardines: Consta de la Introducción de Ethan, una quest para encontrar 4 objetos por pedido suyo para comprobar si las nuevas invitadas son quien dicen que eran. Sienna debe encontrar 4 objetos en los jardines de la mansión y presentarlos a Ethan. 2 están en el lado derecho del jardín, y otro en el izquierdo.
 El 4to objeto no es obtenible, y requiere que el jugador hable con ambos NPCs y Lailah 1 vez mas luego de obtener los 3 objetos para obtener el 4to y poder pasar al nivel 3.
